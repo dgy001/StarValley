@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ task.title }}</h1>
+<p class="muted">发布者：{{ task.author_identifier }}（老师 Lv.{{ task.author_teacher_level }}） | 创建时间：{{ task.created_at }}</p>
+
+<section class="card">
+  <h3>任务描述</h3>
+  <p style="white-space: pre-wrap;">{{ task.description }}</p>
+</section>
+
+<section class="card">
+  <h3>评审与积分说明</h3>
+  <p class="muted">接任务与积分无关。积分仅用于衡量活跃与实力：学生完成任务会获得基础积分；作品优秀经评审团打分后，学生与老师将获得额外积分（学生更多）。</p>
+</section>
+
+{% if current_user %}
+  {% if current_user.role == 'student' %}
+    {% if task.status == 'open' %}
+      <form method="post" action="{{ url_for('task_accept', task_id=task.id) }}">
+        <button type="submit" {% if user_accepted %}disabled{% endif %}>{{ '已接受' if user_accepted else '接受任务' }}</button>
+      </form>
+    {% else %}
+      <p class="muted">任务已结束，无法接受。</p>
+    {% endif %}
+  {% endif %}
+  {% if current_user.role == 'teacher' and current_user.id == task.author_id %}
+    <form method="post" action="{{ url_for('task_close' if task.status=='open' else 'task_open', task_id=task.id) }}" style="margin-top:8px;">
+      <button type="submit">{{ '关闭任务' if task.status=='open' else '重新开放' }}</button>
+    </form>
+  {% endif %}
+{% else %}
+  <p class="muted">接受任务请先登录。</p>
+{% endif %}
+
+<section class="card">
+  <h3>接受者</h3>
+  {% if acceptors|length == 0 %}
+    <p class="muted">暂无学生接受该任务。</p>
+  {% else %}
+    <ul class="list">
+      {% for a in acceptors %}
+        <li>
+          <div>
+            <a href="{{ url_for('public_profile', user_id=a.user_id) }}">{{ a.identifier }}</a>
+            <span class="muted">（学生 Lv.{{ a.student_level }}）</span>
+            <span class="muted">状态：{{ a.status }}</span>
+          </div>
+          {% if current_user and (current_user.id == task.author_id or (current_user.role=='student' and current_user.id == a.user_id)) %}
+            <a class="button" href="{{ url_for('direct_message', acc_id=a.id) }}">私信</a>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  {% if current_user and current_user.role == 'student' and user_accepted %}
+    {% if task.status == 'open' %}
+      <p><a class="button" href="{{ url_for('submit_work', task_id=task.id) }}">提交成果</a></p>
+    {% else %}
+      <p class="muted">任务已结束，不能提交新内容。</p>
+    {% endif %}
+  {% endif %}
+</section>
+
+<section class="card">
+  <h3>留言/评论</h3>
+  {% if comments|length == 0 %}
+    <p class="muted">暂无留言。</p>
+  {% else %}
+    <ul class="comments">
+      {% for c in comments %}
+        <li>
+          <div class="comment-meta">
+            <span>{{ c.identifier }}</span>
+            <span class="muted">{{ c.created_at }}</span>
+          </div>
+          <div style="white-space: pre-wrap;">{{ c.content }}</div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% if current_user %}
+    <form method="post" action="{{ url_for('add_comment', task_id=task.id) }}" class="form">
+      <label>我要留言
+        <textarea name="content" rows="3" required></textarea>
+      </label>
+      <button type="submit">发布留言</button>
+    </form>
+  {% else %}
+    <p class="muted">登录后可留言。</p>
+  {% endif %}
+</section>
+{% endblock %}

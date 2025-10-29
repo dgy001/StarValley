@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>私信 - {{ acc.title }}</h1>
+
+<section class="card">
+  {% if messages|length == 0 %}
+    <p class="muted">暂无私信，发送第一条吧。</p>
+  {% else %}
+    <ul class="comments">
+      {% for m in messages %}
+        <li>
+          <div class="comment-meta">
+            <span>{{ m.from_identifier }}</span>
+            <span class="muted">→ {{ m.to_identifier }}</span>
+            <span class="muted">{{ m.created_at }}</span>
+          </div>
+          <div style="white-space: pre-wrap;">{{ m.content }}</div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
+
+<form method="post" class="form">
+  <label>内容
+    <textarea name="content" rows="3" required></textarea>
+  </label>
+  <button type="submit">发送</button>
+  <a class="button" href="{{ url_for('my_tasks') }}">返回“我的任务”</a>
+  <a class="button" href="{{ url_for('task_detail', task_id=acc.task_id) }}">返回任务</a>
+{% endblock %}
+

@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>评审 - {{ acc.title }}</h1>
+<p class="muted">学生：{{ acc.student_identifier }} | 当前状态：{{ acc.status }} | 基础积分：{{ acc.reward_amount or 0 }}</p>
+
+<section class="card">
+  <h3>任务描述</h3>
+  <p style="white-space: pre-wrap;">{{ acc.description }}</p>
+</section>
+
+<section class="card">
+  <h3>作品提交</h3>
+  {% if acc.submission_link %}
+    <p>链接：<a href="{{ acc.submission_link }}" target="_blank">{{ acc.submission_link }}</a></p>
+  {% endif %}
+  {% if acc.submission_file %}
+    <p>文件：<a href="{{ url_for('uploaded_file', filename=acc.submission_file) }}" target="_blank">{{ acc.submission_file }}</a></p>
+  {% endif %}
+  {% if acc.submission_note %}
+    <p>备注：{{ acc.submission_note }}</p>
+  {% endif %}
+  {% if not acc.submission_link and not acc.submission_file %}
+    <p class="muted">暂无可查看的作品内容。</p>
+  {% endif %}
+</section>
+
+<section class="card">
+  <h3>你的评分</h3>
+  <form method="post" class="form">
+    <label>评分（1-5）
+      <input type="number" name="score" min="1" max="5" value="{{ my.rating if my and my.rating is not none else '' }}" required />
+    </label>
+    <label>评语（可选）
+      <input type="text" name="comment" maxlength="200" value="{{ my.comment if my else '' }}" />
+    </label>
+    <button type="submit">提交评审</button>
+    <span class="muted">已评审人数：{{ count }}{% if avg is not none %}，平均分：{{ avg }}{% endif %}</span>
+  </form>
+</section>
+
+<p><a class="button" href="{{ url_for('task_detail', task_id=acc.task_id) }}">查看任务详情</a></p>
+{% endblock %}
+

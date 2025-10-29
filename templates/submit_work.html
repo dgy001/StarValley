@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>提交成果 - {{ task.title }}</h1>
+
+{% if closed %}
+  <p class="flash-item warning">提示：该任务已结束，无法提交新成果。你仍可查看已提交内容。</p>
+{% endif %}
+
+<form method="post" enctype="multipart/form-data" class="form">
+  <label>成果链接（可选）
+    <input type="url" name="link_url" placeholder="https://..." {% if closed %}disabled{% endif %} />
+  </label>
+  <label>上传文件（可选）
+    <input type="file" name="file" {% if closed %}disabled{% endif %} />
+    <span class="muted">支持：zip, pdf, doc(x), ppt(x), xls(x), png, jpg, jpeg, txt, md</span>
+  </label>
+  <label>备注（可选）
+    <textarea name="note" rows="3" {% if closed %}disabled{% endif %}></textarea>
+  </label>
+  <button type="submit" {% if closed %}disabled{% endif %}>提交</button>
+</form>
+
+{% if acc.submission_link or acc.submission_file %}
+  <section class="card">
+    <h3>已提交</h3>
+    <ul class="list">
+      {% if acc.submission_link %}
+        <li>链接：<a href="{{ acc.submission_link }}" target="_blank">{{ acc.submission_link }}</a></li>
+      {% endif %}
+      {% if acc.submission_file %}
+        <li>文件：<a href="{{ url_for('uploaded_file', filename=acc.submission_file) }}" target="_blank">{{ acc.submission_file }}</a></li>
+      {% endif %}
+      {% if acc.submission_note %}
+        <li>备注：{{ acc.submission_note }}</li>
+      {% endif %}
+    </ul>
+  </section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>个人信息</h1>
+
+<form method="post" class="form">
+  <fieldset class="card">
+    <legend>角色设置</legend>
+    <label>角色
+      <select name="role">
+        <option value="student" {% if current_role=='student' %}selected{% endif %}>学生（可接受任务）</option>
+        <option value="teacher" {% if current_role=='teacher' %}selected{% endif %}>老师（可发布任务）</option>
+      </select>
+    </label>
+    <p class="muted">你可以随时在此切换角色以体验不同功能。</p>
+  </fieldset>
+  <section class="card">
+    <h3>我的等级</h3>
+    <p class="muted">老师等级和学生等级相互独立，任务完成会提升相应等级。</p>
+    <ul class="list">
+      <li>老师等级：Lv.{{ current_user.teacher_level }}</li>
+      <li>学生等级：Lv.{{ current_user.student_level }}</li>
+    </ul>
+  </section>
+  <label>专业
+    <input type="text" name="major" value="{{ profile.major if profile else '' }}" />
+  </label>
+  <label>技能（用逗号分隔）
+    <input type="text" name="skills" value="{{ profile.skills if profile else '' }}" />
+  </label>
+  <label>个人简介
+    <textarea name="bio" rows="4">{{ profile.bio if profile else '' }}</textarea>
+  </label>
+  <label>相关链接（如GitHub/作品集）
+    <input type="text" name="links" value="{{ profile.links if profile else '' }}" />
+  </label>
+  <button type="submit">保存</button>
+</form>
+{% endblock %}

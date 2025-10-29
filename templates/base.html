@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>悬赏平台</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="{{ url_for('task_list') }}">悬赏平台</a>
+        <div class="nav-links">
+          {% if current_user %}
+            <a href="{{ url_for('task_list') }}">任务</a>
+            <a href="{{ url_for('profile') }}">个人信息</a>
+            <a href="{{ url_for('my_tasks') }}">我的任务</a>
+            {% if current_user.role == 'teacher' %}
+              <a href="{{ url_for('task_new') }}">发布任务</a>
+            {% endif %}
+            <a href="{{ url_for('notifications') }}">通知{% if unread_notifications %}<span class="dot">{{ unread_notifications }}</span>{% endif %}</a>
+            <span class="small muted">积分：{{ current_user.points_balance }}</span>
+            <a href="{{ url_for('public_profile', user_id=current_user.id) }}">我的主页</a>
+            {% if current_user.is_admin %}
+              <a href="{{ url_for('admin_home') }}">管理员</a>
+            {% endif %}
+            <span class="muted">{{ current_user.identifier }}（{{ '老师' if current_user.role == 'teacher' else '学生' }} Lv.{{ current_user.teacher_level if current_user.role=='teacher' else current_user.student_level }}）</span>
+            <form class="inline" method="post" action="{{ url_for('logout') }}">
+              <button type="submit" class="link">退出</button>
+            </form>
+          {% else %}
+            <a href="{{ url_for('login') }}">登录</a>
+            <a href="{{ url_for('register') }}">注册</a>
+          {% endif %}
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          <ul class="flash">
+            {% for category, message in messages %}
+              <li class="flash-item {{ category }}">{{ message }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </main>
+  </body>
+  </html>

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>互评 - {{ acc.title }}</h1>
+<p class="muted">{{ '老师为学生评分' if role == 'teacher' else '学生为老师评分' }}</p>
+
+<form method="post" class="form">
+  <label>评分（1-5）
+    <input type="number" name="score" min="1" max="5" required />
+  </label>
+  <label>评语（一句话）
+    <input type="text" name="comment" maxlength="200" />
+  </label>
+  <button type="submit">提交评价</button>
+</form>
+
+{% endblock %}
+

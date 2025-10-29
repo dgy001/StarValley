@@ -1,0 +1,583 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.249.50:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 16:54:50] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:54:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:55:03] "[32mPOST /register HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:55:03] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:55:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:55:09] "[32mPOST /login HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:55:09] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:55:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 16:56:55] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:56:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:02] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:02] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:03] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:04] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:09] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:57:09] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:12] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:18] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:26] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:57:26] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 16:57:27] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:33] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:35] "[32mPOST /notifications HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:57:35] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:37] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:43] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:43] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:47] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:50] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:57:50] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:51] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:52] "GET /tasks/new HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:57:58] "[32mPOST /tasks/new HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:57:58] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:57:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:01] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:03] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:03] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:05] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:08] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:10] "[32mPOST /tasks/2/comment HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:10] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:13] "[32mPOST /tasks/2/comment HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:13] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:15] "[32mPOST /tasks/2/accept HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:15] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:17] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:34] "[32mPOST /dm/3 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:34] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:36] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:39] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:41] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:42] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:47] "[32mPOST /dm/3 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:47] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:52] "[32mPOST /dm/3 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:52] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:58:59] "[32mPOST /dm/3 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:58:59] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:58:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:12] "[32mPOST /dm/3 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:59:12] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:22] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:24] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:26] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:28] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:30] "[32mPOST /notifications HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 16:59:30] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:32] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:54] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 16:59:55] "GET /tasks/2/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 16:59:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:06] "[32mPOST /tasks/2/submit HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:00:06] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:11] "GET /tasks/2/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:14] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:16] "GET /tasks/1 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:22] "GET /tasks/1/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:23] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:27] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:45] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:46] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:49] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:51] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:00:51] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:52] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:00:54] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:00:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:04] "[32mPOST /tasks/2/close HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:01:04] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:06] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:09] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:11] "[32mPOST /tasks/2/open HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:01:11] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:12] "[32mPOST /tasks/2/close HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:01:12] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:15] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:17] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:19] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:01:20] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:27] "[32mPOST /acceptances/3/complete HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:01:27] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:28] "GET /acceptances/3/rate HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:34] "[32mPOST /acceptances/3/rate HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:01:34] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:36] "GET /acceptances/3/rate HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:37] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:38] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:40] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:42] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:44] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:47] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:56] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:01:59] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:01:59] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:01:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:02:00] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:02:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:02:05] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:02:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:02:06] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:02:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:02:54] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:02:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:02:58] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:02:58] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:02:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:02:59] "GET /tasks/new HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:02:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:00] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:01] "[32mPOST /tasks/2/open HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:01] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:03] "[32mPOST /tasks/2/close HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:03] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:05] "[32mPOST /tasks/2/open HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:05] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:05] "[32mPOST /tasks/2/close HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:05] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:07] "[32mPOST /tasks/2/open HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:07] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:09] "[32mPOST /tasks/2/close HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:09] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:11] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:13] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:16] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:18] "[32mPOST /profile HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:18] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:20] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:20] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:22] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:27] "GET /tasks/2/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:03:32] "[32mPOST /tasks/2/submit HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:03:32] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:34] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:35] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:44] "GET /dm/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:47] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:48] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:03:50] "GET /tasks/2/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:03:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:04:56] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:04:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:04:58] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:04:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:00] "GET /tasks/1/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:03] "GET /u/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:08] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:11] "[32mPOST /logout HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:05:11] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:16] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:25] "[32mPOST /register HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:05:25] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:30] "GET /tasks/4 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:05:35] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:37] "GET /tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:45] "[32mPOST /tasks/3/accept HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:05:45] "GET /tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:51] "GET /dm/5 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:53] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:56] "GET /dm/5 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:05:57] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:05:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:06:09] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:06:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:00] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:03] "GET /tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:08] "[32mPOST /logout HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:07:08] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:15] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:19] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:28] "POST /register HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:07:31] "POST /register HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:07:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:09:04] "[32mPOST /register HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:09:04] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:09:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:09:08] "GET /tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:09:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:09:09] "[32mPOST /tasks/3/accept HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:09:09] "GET /tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:09:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:09:14] "GET /u/8 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:09:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:09:22] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:09:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:09:24] "GET /tasks/2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:09:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:23:18] "GET /u/12 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:23:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:35:38] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:35:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:42:34] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:42:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:42:35] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:42:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:42:37] "GET /jury/11 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:42:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:43:03] "[32mPOST /jury/11 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:43:03] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:43:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:43:07] "[32mPOST /notifications HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:43:07] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:43:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:43:08] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:43:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:43:11] "GET /tasks/9 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:43:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:43:15] "[32mPOST /tasks/9/accept HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:43:15] "GET /tasks/9 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:43:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:45:09] "GET /dm/14 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:45:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:45:12] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:45:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:45:16] "GET /tasks/11 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:45:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:45:17] "GET /u/31 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:45:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:47:05] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:47:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:47:06] "GET /tasks/12 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:47:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:47:13] "[32mPOST /tasks/12/accept HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:47:13] "GET /tasks/12 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:47:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:47:15] "GET /tasks/12/submit HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:47:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:47:18] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:47:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:47:20] "GET /u/12 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:47:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:17] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:20] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:24] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:26] "GET /dm/16 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:32] "[32mPOST /dm/16 HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:49:32] "GET /dm/16 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:35] "GET /u/12 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:49:40] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:49:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:55:22] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:55:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:55:23] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py", line 327, in wrapped
+    return view(*args, **kwargs)
+  File "/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py", line 555, in profile
+    db.execute('INSERT INTO profiles (user_id, major, skills, bio, links) VALUES (?,?,?,?,?)', (session['user_id'], major, skills, bio, links))
+UnboundLocalError: local variable 'major' referenced before assignment
+127.0.0.1 - - [29/Oct/2025 17:55:23] "GET /profile?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:55:23] "GET /profile?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:55:23] "GET /profile?__debugger__=yes&cmd=resource&f=console.png&s=5CvvAbyTmsv6qAWFogR8 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:55:23] "GET /profile?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:55:27] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/200106070/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py", line 327, in wrapped
+    return view(*args, **kwargs)
+  File "/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py", line 555, in profile
+    db.execute('INSERT INTO profiles (user_id, major, skills, bio, links) VALUES (?,?,?,?,?)', (session['user_id'], major, skills, bio, links))
+UnboundLocalError: local variable 'major' referenced before assignment
+127.0.0.1 - - [29/Oct/2025 17:55:27] "[36mGET /profile?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:55:27] "[36mGET /profile?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:55:27] "[36mGET /profile?__debugger__=yes&cmd=resource&f=console.png&s=5CvvAbyTmsv6qAWFogR8 HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/200106070/Desktop/悬赏平台-GPT-5版/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 262-556-513
+127.0.0.1 - - [29/Oct/2025 17:59:01] "GET /profile HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:59:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:59:03] "GET /my HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:59:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:59:03] "GET /notifications HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:59:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:59:04] "GET /u/12 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:59:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 17:59:06] "[32mPOST /logout HTTP/1.1[0m" 302 -
+127.0.0.1 - - [29/Oct/2025 17:59:06] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 17:59:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 18:03:12] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 18:03:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [29/Oct/2025 18:03:13] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Oct/2025 18:03:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

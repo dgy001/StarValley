@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>公开主页</h1>
+
+<section class="card">
+  <h3>基本信息</h3>
+  <p>账号：{{ u.identifier }}（{{ '老师' if u.role=='teacher' else '学生' }}）</p>
+  <p>等级：
+    {% if u.role=='teacher' %}
+      老师 Lv.{{ u.teacher_level }}
+    {% else %}
+      学生 Lv.{{ u.student_level }}
+    {% endif %}
+  </p>
+  {% if profile %}
+    <ul class="list">
+      {% if profile.major %}<li>专业：{{ profile.major }}</li>{% endif %}
+      {% if profile.skills %}<li>技能：{{ profile.skills }}</li>{% endif %}
+      {% if profile.bio %}<li>简介：{{ profile.bio }}</li>{% endif %}
+      {% if profile.links %}<li>链接：{{ profile.links }}</li>{% endif %}
+    </ul>
+  {% else %}
+    <p class="muted">该用户尚未填写个人信息。</p>
+  {% endif %}
+  <p>信誉分数：{% if reputation is not none %}{{ reputation }} / 5{% else %}<span class="muted">暂无</span>{% endif %}</p>
+</section>
+
+<section class="card">
+  <h3>历史评价（最近）</h3>
+  {% if ratings|length == 0 %}
+    <p class="muted">暂无评价。</p>
+  {% else %}
+    <ul class="list">
+      {% for r in ratings %}
+        <li>
+          <div>
+            <span>评分：{{ r.score }}</span>
+            {% if r.comment %}<span class="muted"> | 评语：{{ r.comment }}</span>{% endif %}
+          </div>
+          <div class="small muted">
+            来自：<a href="{{ url_for('task_detail', task_id=r.task_id) }}">《{{ r.task_title }}》</a>
+            {% if u.role == 'student' %}
+              | 老师：<a href="{{ url_for('public_profile', user_id=r.rater_id) }}">{{ r.rater_identifier }}</a>
+            {% else %}
+              | 学生：<a href="{{ url_for('public_profile', user_id=r.rater_id) }}">{{ r.rater_identifier }}</a>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
+
+<section class="card">
+  <h3>积分记录</h3>
+  <p class="muted">累计获得：{{ points_received or 0 }} 分 | 累计付出：{{ points_given or 0 }} 分 | 当前余额：{{ (points_received or 0) - (points_given or 0) }} 分</p>
+  <h4>获得</h4>
+  {% if rewards_received|length == 0 %}
+    <p class="muted">暂无记录。</p>
+  {% else %}
+    <ul class="list">
+      {% for r in rewards_received %}
+        <li>
+          <span>《{{ r.title }}》 积分 × {{ r.reward_amount or '-' }}</span>
+          <span class="muted"> 时间：{{ r.created_at }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  <h4>付出</h4>
+  {% if rewards_given|length == 0 %}
+    <p class="muted">暂无记录。</p>
+  {% else %}
+    <ul class="list">
+      {% for r in rewards_given %}
+        <li>
+          <span>《{{ r.title }}》 积分 × {{ r.reward_amount or '-' }}</span>
+          <span class="muted"> 时间：{{ r.created_at }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
+{% endblock %}

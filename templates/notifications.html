@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>通知</h1>
+
+<form method="post" class="form">
+  <button type="submit">全部标记为已读</button>
+  <span class="muted">未读：{{ unread_notifications }}</span>
+  <p class="muted">刷新后红点会消失。</p>
+  <hr />
+</form>
+
+{% if items|length == 0 %}
+  <p class="muted">暂无通知。</p>
+{% else %}
+  <ul class="list">
+    {% for n in items %}
+      <li>
+        <div>
+          {% if n.link_url %}
+            <a href="{{ n.link_url }}">{{ n.message }}</a>
+          {% else %}
+            {{ n.message }}
+          {% endif %}
+          <span class="muted">{{ n.created_at }}</span>
+          {% if not n.is_read %}<span class="dot">•</span>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
+{% endblock %}
+

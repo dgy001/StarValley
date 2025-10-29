@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>发布任务</h1>
+
+<form method="post" class="form">
+  <label>标题
+    <input type="text" name="title" required />
+  </label>
+  <label>描述
+    <textarea name="description" rows="6" required></textarea>
+  </label>
+  <section class="card">
+    <h3>说明</h3>
+    <p class="muted">接任务不与积分挂钩。积分仅用于衡量活跃与实力：老师发布任务、学生完成任务、优秀作品评审通过都会获得系统积分。</p>
+  </section>
+  <button type="submit">发布</button>
+</form>
+{% endblock %}
