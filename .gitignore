@@ -1,0 +1,16 @@
+# Local accounts, messages, attachments and process state
+*.sqlite*
+*.db
+*.db-*
+/uploads/
+/instance/
+*.pid
+*.log
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

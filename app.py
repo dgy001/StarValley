@@ -1,4 +1,5 @@
 import os
+import secrets
 import sqlite3
 from datetime import datetime
 from functools import wraps
@@ -296,7 +297,8 @@ def create_app():
     ensure_dirs()
     app = Flask(__name__)
     app.config['UPLOAD_FOLDER'] = UPLOAD_DIR
-    app.secret_key = os.environ.get("FLASK_SECRET_KEY", "dev-secret-change-me")
+    # Local runs get independent sessions. Set a shared key for persistent sessions.
+    app.secret_key = os.environ.get("FLASK_SECRET_KEY") or secrets.token_hex(32)
     # Comma-separated domains, e.g. "school.edu,univ.edu.cn"
     app.config['ALLOWED_EMAIL_DOMAINS'] = [d.strip().lower() for d in os.environ.get('ALLOWED_EMAIL_DOMAINS', 'school.edu').split(',') if d.strip()]
     # Admin emails (comma separated)
@@ -1134,4 +1136,4 @@ def create_app():
 
 if __name__ == "__main__":
     app = create_app()
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)), debug=True)
+    app.run(host=os.environ.get("HOST", "127.0.0.1"), port=int(os.environ.get("PORT", 5000)), debug=False)
